@@ -34,7 +34,7 @@ PHP mindestens 8.1; WordPress mindestens 6.7. ClassicPress wird ab 1.4.0 nicht m
 
 ## Herkunft und Lizenz
 
-Updater 2.2.0: unveränderte Runtime aus der offiziellen DECKERWEB-Distribution `deckerweb-updater-2.2.0.zip`. Library 1.1.0: unveränderte Runtime aus der veröffentlichten 1.1.0-Distribution, mit lokalem 27er-Katalog; der optionale aktuelle Onlinekatalog wird separat gepflegt. Beide Komponenten sind GPL-2.0-or-later. Der Host ergänzt Übersetzungen und die eigene Paketprüfung. Öffentliche Updates verwenden bei aktivierter Library deren freigegebenen Katalog; andernfalls fragt der Updater GitHub direkt ab. Die Paketidentitätsprüfung bleibt in beiden Fällen aktiv.
+Updater 2.2.1: unveränderte Runtime aus der offiziellen DECKERWEB-Distribution `deckerweb-updater-2.2.1.zip`. Library 1.1.0: unveränderte Runtime aus der veröffentlichten 1.1.0-Distribution, mit lokalem 27er-Katalog; der optionale aktuelle Onlinekatalog wird separat gepflegt. Beide Komponenten sind GPL-2.0-or-later. Der Host ergänzt Übersetzungen und die eigene Paketprüfung. Öffentliche Updates verwenden bei aktivierter Library deren freigegebenen Katalog; andernfalls fragt der Updater GitHub direkt ab. Die Paketidentitätsprüfung bleibt in beiden Fällen aktiv.
 
 Frühere Werbegrafiken mit Remix Icon bleiben mit ihrer bisherigen Herkunftsangabe archiviert. Die aktuellen freigegebenen Grafiken sind eigenständige DECKERWEB-Grafiken mit editierbaren SVG-Quellen. Der Original-SVG-Platzhalter von 1.3.0 bleibt in beiden Tabellen-Ausgabezweigen bytegleich erhalten. Die freigegebene Variante in Navy/Teal verwendet „Choose. Replace. Done.“ / „Auswählen. Ersetzen. Fertig.“.
 

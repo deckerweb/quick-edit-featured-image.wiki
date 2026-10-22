@@ -2,6 +2,9 @@
 
 [Deutsch](CHANGELOG-de)
 
+### 1.4.2 · 2026-10-22
+- **Fixed:** Use the bundled updater reliably when other plugins load older updater versions first.
+
 ### 1.4.1 · 2026-10-21
 - **Improved:** Updated shared plugin catalog and update integration with Library 1.1.0 and Updater 2.2.0.
 - **Fixed:** Hardened featured-image preview output.

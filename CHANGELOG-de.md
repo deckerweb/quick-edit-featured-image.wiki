@@ -2,6 +2,9 @@
 
 [English](CHANGELOG)
 
+### 1.4.2 · 2026-10-22
+- **Behoben:** Mitgelieferten Updater zuverlässig verwenden, auch wenn andere Plugins zuvor ältere Updater-Versionen laden.
+
 ### 1.4.1 · 2026-10-21
 - **Verbessert:** Gemeinsamen Plugin-Katalog und Updateintegration mit Library 1.1.0 und Updater 2.2.0 aktualisiert.
 - **Behoben:** Ausgabe der Beitragsbild-Vorschau zusätzlich abgesichert.

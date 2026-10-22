@@ -34,7 +34,7 @@ PHP minimum 8.1; WordPress minimum 6.7. ClassicPress is no longer supported as o
 
 ## Origin and license
 
-Updater 2.2.0: unchanged runtime from the official DECKERWEB distribution `deckerweb-updater-2.2.0.zip`. Library 1.1.0: unchanged runtime from the published 1.1.0 distribution, with the local 27-plugin catalog; the optional current online catalog is maintained separately. Both are GPL-2.0-or-later. The host adds translations and its own package validation. Public updates use the Library’s approved catalog when enabled; otherwise the updater uses GitHub directly. Package identity checks remain active in both modes.
+Updater 2.2.1: unchanged runtime from the official DECKERWEB distribution `deckerweb-updater-2.2.1.zip`. Library 1.1.0: unchanged runtime from the published 1.1.0 distribution, with the local 27-plugin catalog; the optional current online catalog is maintained separately. Both are GPL-2.0-or-later. The host adds translations and its own package validation. Public updates use the Library’s approved catalog when enabled; otherwise the updater uses GitHub directly. Package identity checks remain active in both modes.
 
 The current approved artwork is original DECKERWEB artwork with editable SVG sources. The original 1.3.0 SVG placeholder remains byte-identical in both table rendering branches. The approved navy/teal artwork uses “Choose. Replace. Done.” / “Auswählen. Ersetzen. Fertig.”.
 
