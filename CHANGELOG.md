@@ -2,6 +2,9 @@
 
 [Deutsch](CHANGELOG-de)
 
+### 1.4.3 · 2026-11-08
+- **Fixed:** Update deckerweb Library to 1.3.0 and Updater to 2.4.0, with catalog-independent updates, bounded downloads and stricter package checks.
+
 ### 1.4.2 · 2026-10-22
 - **Fixed:** Use the bundled updater reliably when other plugins load older updater versions first.
 
